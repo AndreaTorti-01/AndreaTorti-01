@@ -2,7 +2,7 @@
 
 Here's a preview of some of my work, enjoy!
 
-**I built a raw photo editing software to perfectly suit my own workflow, which also accurately emulates film stock. It's also on the Microsoft Store!**
+**I built a raw photo editing software to perfectly suit my own workflow, which accurately emulates film stock. It's also on the Microsoft Store!**
 
 [Ljós Website](https://andreatorti-01.github.io/Ljos)
 
